@@ -1,0 +1,32 @@
+{
+  "name": "idb",
+  "description": "A small wrapper that makes IndexedDB usable",
+  "keywords": [
+    "idb"
+  ],
+  "license": "ISC",
+  "homepage": "git://github.com/jakearchibald/idb",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/jakearchibald/idb.git"
+  },
+  "filename": "umd.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "idb",
+    "fileMap": [
+      {
+        "basePath": "build",
+        "files": [
+          "umd.js",
+          "index.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Jake Archibald"
+    }
+  ]
+}
