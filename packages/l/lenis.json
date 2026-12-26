@@ -1,0 +1,40 @@
+{
+  "name": "lenis",
+  "description": "How smooth scroll should be",
+  "keywords": [
+    "scroll",
+    "smooth",
+    "lenis",
+    "react",
+    "vue"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/darkroomengineering/lenis",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/darkroomengineering/lenis.git"
+  },
+  "filename": "lenis.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "lenis",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "lenis.min.js",
+          "lenis.js",
+          "lenis.css"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "darkroom.engineering"
+    }
+  ],
+  "optimization": {
+    "js": false
+  }
+}
