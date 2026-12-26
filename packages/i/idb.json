@@ -5,10 +5,10 @@
     "idb"
   ],
   "license": "ISC",
-  "homepage": "git://github.com/jakearchibald/idb",
+  "homepage": "https://github.com/jakearchibald/idb",
   "repository": {
     "type": "git",
-    "url": "git://github.com/jakearchibald/idb.git"
+    "url": "https://github.com/jakearchibald/idb.git"
   },
   "filename": "umd.js",
   "autoupdate": {
