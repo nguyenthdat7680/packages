@@ -1,0 +1,26 @@
+{
+  "name": "graphql-tag",
+  "description": "A JavaScript template literal tag that parses GraphQL queries",
+  "keywords": [
+    "graphql-tag"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/apollographql/graphql-tag#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apollographql/graphql-tag.git"
+  },
+  "filename": "graphql-tag.umd.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "graphql-tag",
+    "fileMap": [
+      {
+        "basePath": "lib",
+        "files": [
+          "graphql-tag.umd.js"
+        ]
+      }
+    ]
+  }
+}
