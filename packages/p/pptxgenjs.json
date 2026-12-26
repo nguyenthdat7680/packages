@@ -1,0 +1,43 @@
+{
+  "name": "pptxgenjs",
+  "description": "Create JavaScript PowerPoint Presentations",
+  "keywords": [
+    "es6-powerpoint",
+    "html-to-powerpoint",
+    "javascript-create-powerpoint",
+    "javascript-create-pptx",
+    "javascript-generate-pptx",
+    "javascript-powerpoint",
+    "javascript-powerpoint-charts",
+    "javascript-pptx"
+  ],
+  "license": "MIT",
+  "homepage": "https://gitbrent.github.io/PptxGenJS/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gitbrent/PptxGenJS.git"
+  },
+  "filename": "pptxgen.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "pptxgenjs",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "pptxgen.min.js",
+          "pptxgen.bundle.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Brent Ely",
+      "url": "https://github.com/gitbrent/"
+    }
+  ],
+  "optimization": {
+    "js": false
+  }
+}
