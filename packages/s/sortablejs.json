@@ -1,0 +1,37 @@
+{
+  "name": "sortablejs",
+  "description": "JavaScript library for reorderable drag-and-drop lists on modern browsers and touch devices. No jQuery required. Supports Meteor, AngularJS, React, Polymer, Vue, Knockout and any CSS library, e.g. Bootstrap.",
+  "keywords": [
+    "sortable",
+    "reorder",
+    "drag",
+    "meteor",
+    "angular",
+    "ng-sortable",
+    "react",
+    "vue"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/SortableJS/Sortable#readme",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/SortableJS/Sortable.git"
+  },
+  "filename": "Sortable.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "sortablejs",
+    "fileMap": [
+      {
+        "basePath": "",
+        "files": [
+          "Sortable.min.js",
+          "Sortable.js"
+        ]
+      }
+    ]
+  },
+  "optimization": {
+    "js": false
+  }
+}
