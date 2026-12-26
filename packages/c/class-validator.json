@@ -1,0 +1,35 @@
+{
+  "name": "class-validator",
+  "description": "Decorator-based property validation for classes.",
+  "keywords": [
+    "class-validator"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/typestack/class-validator#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/typestack/class-validator.git"
+  },
+  "filename": "class-validator.umd.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "class-validator",
+    "fileMap": [
+      {
+        "basePath": "bundles",
+        "files": [
+          "class-validator.umd.min.js",
+          "class-validator.umd.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "TypeStack contributors"
+    }
+  ],
+  "optimization": {
+    "js": false
+  }
+}
