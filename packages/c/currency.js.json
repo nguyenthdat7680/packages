@@ -15,7 +15,7 @@
   "homepage": "http://scurker.github.io/currency.js",
   "repository": {
     "type": "git",
-    "url": "git://github.com/scurker/currency.js.git"
+    "url": "https://github.com/scurker/currency.js.git"
   },
   "filename": "currency.umd.js",
   "autoupdate": {
