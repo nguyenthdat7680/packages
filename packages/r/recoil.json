@@ -1,0 +1,30 @@
+{
+  "name": "recoil",
+  "description": "Recoil - A state management library for React",
+  "keywords": [
+    "recoil"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/facebookexperimental/Recoil#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/facebookexperimental/Recoil.git"
+  },
+  "filename": "index.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "recoil",
+    "fileMap": [
+      {
+        "basePath": "umd",
+        "files": [
+          "index.min.js",
+          "index.js"
+        ]
+      }
+    ]
+  },
+  "optimization": {
+    "js": false
+  }
+}
