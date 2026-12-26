@@ -1,0 +1,39 @@
+{
+  "name": "rrule",
+  "description": "JavaScript library for working with recurrence rules for calendar dates.",
+  "keywords": [
+    "dates",
+    "recurrences",
+    "calendar",
+    "icalendar",
+    "rfc"
+  ],
+  "license": "BSD-3-Clause",
+  "homepage": "http://jakubroztocil.github.io/rrule/",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/jakubroztocil/rrule.git"
+  },
+  "filename": "rrule.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "rrule",
+    "fileMap": [
+      {
+        "basePath": "dist/es5",
+        "files": [
+          "rrule.min.js",
+          "rrule.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Jakub Roztocil, Lars Sch\u00f6ning, and David Golightly"
+    }
+  ],
+  "optimization": {
+    "js": false
+  }
+}
