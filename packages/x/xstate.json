@@ -1,0 +1,42 @@
+{
+  "name": "xstate",
+  "description": "Finite State Machines and Statecharts for the Modern Web.",
+  "keywords": [
+    "statechart",
+    "state machine",
+    "finite state machine",
+    "finite automata",
+    "scxml",
+    "state",
+    "interpreter",
+    "graph"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/statelyai/xstate/tree/main/packages/core#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/statelyai/xstate.git"
+  },
+  "filename": "xstate.umd.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "xstate",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "xstate.umd.min.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "David Khourshid",
+      "email": "davidkpiano@gmail.com"
+    }
+  ],
+  "optimization": {
+    "js": false
+  }
+}
