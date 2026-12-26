@@ -1,0 +1,42 @@
+{
+  "name": "url-parse",
+  "description": "Small footprint URL parser that works seamlessly across Node.js and browser environments",
+  "keywords": [
+    "URL",
+    "parser",
+    "uri",
+    "url",
+    "parse",
+    "query",
+    "string",
+    "querystring"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/unshiftio/url-parse#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unshiftio/url-parse.git"
+  },
+  "filename": "url-parse.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "url-parse",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "url-parse.min.js",
+          "url-parse.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Arnout Kazemier"
+    }
+  ],
+  "optimization": {
+    "js": false
+  }
+}
