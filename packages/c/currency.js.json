@@ -1,0 +1,40 @@
+{
+  "name": "currency.js",
+  "description": "A small, lightweight javascript library for working with currency values.",
+  "keywords": [
+    "currency",
+    "money",
+    "utilities",
+    "accounting",
+    "format",
+    "number",
+    "parse",
+    "precision"
+  ],
+  "license": "MIT",
+  "homepage": "http://scurker.github.io/currency.js",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/scurker/currency.js.git"
+  },
+  "filename": "currency.umd.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "currency.js",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "currency.umd.js",
+          "currency.min.js",
+          "currency.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Jason Wilson"
+    }
+  ]
+}
