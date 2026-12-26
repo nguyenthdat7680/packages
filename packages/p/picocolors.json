@@ -1,0 +1,35 @@
+{
+  "name": "picocolors",
+  "description": "The tiniest and the fastest library for terminal output formatting with ANSI colors",
+  "keywords": [
+    "terminal",
+    "colors",
+    "formatting",
+    "cli",
+    "console"
+  ],
+  "license": "ISC",
+  "homepage": "https://github.com/alexeyraspopov/picocolors#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexeyraspopov/picocolors.git"
+  },
+  "filename": "picocolors.browser.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "picocolors",
+    "fileMap": [
+      {
+        "basePath": "",
+        "files": [
+          "picocolors.browser.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Alexey Raspopov"
+    }
+  ]
+}
