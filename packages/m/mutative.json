@@ -1,0 +1,40 @@
+{
+  "name": "mutative",
+  "description": "Immutable updates in JavaScript. Correctness first. Fast by default.",
+  "keywords": [
+    "immutable",
+    "mutable",
+    "copy-on-write",
+    "mutative",
+    "immutability",
+    "mutation"
+  ],
+  "license": "MIT",
+  "homepage": "https://mutative.js.org/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unadlib/mutative.git"
+  },
+  "filename": "mutative.umd.production.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "mutative",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "mutative.umd.production.min.js",
+          "mutative.umd.development.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "unadlib"
+    }
+  ],
+  "optimization": {
+    "js": false
+  }
+}
