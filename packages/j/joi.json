@@ -9,7 +9,7 @@
   "homepage": "https://github.com/hapijs/joi#readme",
   "repository": {
     "type": "git",
-    "url": "git://github.com/hapijs/joi.git"
+    "url": "https://github.com/hapijs/joi.git"
   },
   "filename": "joi-browser.min.js",
   "autoupdate": {
