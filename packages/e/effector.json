@@ -1,0 +1,39 @@
+{
+  "name": "effector",
+  "description": "Business logic with ease",
+  "keywords": [
+    "business",
+    "logic",
+    "data",
+    "flow",
+    "state management",
+    "state manager",
+    "algebraic effects",
+    "model"
+  ],
+  "license": "MIT",
+  "homepage": "https://effector.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/effector/effector.git"
+  },
+  "filename": "effector.umd.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "effector",
+    "fileMap": [
+      {
+        "basePath": "",
+        "files": [
+          "effector.umd.js",
+          "effector.umd.min.js"
+        ]
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Zero Bias"
+    }
+  ]
+}
