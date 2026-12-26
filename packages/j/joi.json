@@ -1,0 +1,30 @@
+{
+  "name": "joi",
+  "description": "Object schema validation",
+  "keywords": [
+    "schema",
+    "validation"
+  ],
+  "license": "BSD-3-Clause",
+  "homepage": "https://github.com/hapijs/joi#readme",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/hapijs/joi.git"
+  },
+  "filename": "joi-browser.min.js",
+  "autoupdate": {
+    "source": "npm",
+    "target": "joi",
+    "fileMap": [
+      {
+        "basePath": "dist",
+        "files": [
+          "joi-browser.min.js"
+        ]
+      }
+    ]
+  },
+  "optimization": {
+    "js": false
+  }
+}
