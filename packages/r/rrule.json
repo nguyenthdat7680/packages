@@ -12,7 +12,7 @@
   "homepage": "http://jakubroztocil.github.io/rrule/",
   "repository": {
     "type": "git",
-    "url": "git://github.com/jakubroztocil/rrule.git"
+    "url": "https://github.com/jakubroztocil/rrule.git"
   },
   "filename": "rrule.min.js",
   "autoupdate": {
